@@ -17,7 +17,7 @@ public class AverageCalculator {
         }
 
         double average = sum / count;
-
+,
         System.out.println("The average is: " + average);
 
         scanner.close();
